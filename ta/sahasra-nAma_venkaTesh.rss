@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:itunesu="http://www.itunesu.com/feed" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Venkatesh on Vishnu Sahasranama सहस्रनामसु वेङ्कटेशः</title>
+    <description>Talks on Vishnu Sahasranama by Dr Venkatesh.</description>
+    <itunes:subtitle>Venkatesh on Vishnu Sahasranama सहस्रनामसु वेङ्कटेशः</itunes:subtitle>
+    <itunes:summary>Talks on Vishnu Sahasranama by Dr Venkatesh.</itunes:summary>
+    <link>https://archive.org/details/sahasra-nAma_venkaTesh</link>
+    <language>ta</language>
+    <lastBuildDate>Fri, 04 Dec 2026 05:55:12 GMT</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 05:55:12 GMT</pubDate>
+    <webMaster>podcast-bhaaratii@googlegroups.com</webMaster>
+    <itunes:author>Dr Venkatesh</itunes:author>
+    <itunes:owner>
+      <itunes:name>podcast-bhaaratii@googlegroups.com</itunes:name>
+      <itunes:email>podcast-bhaaratii@googlegroups.com</itunes:email>
+    </itunes:owner>
+    <image>
+      <url>https://i.imgur.com/dQjPQYi.jpg</url>
+      <title>Venkatesh on Vishnu Sahasranama सहस्रनामसु वेङ्कटेशः</title>
+      <link>https://archive.org/details/sahasra-nAma_venkaTesh</link>
+    </image>
+    <itunes:image href="https://i.imgur.com/dQjPQYi.jpg"/>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:keywords></itunes:keywords>
+    <item>
+      <title>ST_20231103_1000_Namangal_959_KavasamKonnect.mp3</title>
+      <description>ST_20231103_1000_Namangal_959_KavasamKonnect.mp3</description>
+      <link>https://archive.org/download/sahasra-nAma_venkaTesh/ST_20231103_1000_Namangal_959_KavasamKonnect.mp3</link>
+      <itunes:summary>ST_20231103_1000_Namangal_959_KavasamKonnect.mp3</itunes:summary>
+      <itunes:subtitle>ST_20231103_1000_Namangal_959_KavasamKonnect.mp3</itunes:subtitle>
+      <guid>https://archive.org/download/sahasra-nAma_venkaTesh/ST_20231103_1000_Namangal_959_KavasamKonnect.mp3</guid>
+      <enclosure url="https://archive.org/download/sahasra-nAma_venkaTesh/ST_20231103_1000_Namangal_959_KavasamKonnect.mp3" type="audio/mpeg" length="2874344"/>
+      <itunes:duration>00:11:58</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 05:55:12 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
