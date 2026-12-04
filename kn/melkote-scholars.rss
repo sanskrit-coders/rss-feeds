@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:itunesu="http://www.itunesu.com/feed" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Melkote Scholars talks मेलुकोटे-विद्वद्-भाषणानि</title>
+    <description>Lectures and talks by Melkote Scholars on Vedanta, Sanskrit, and Srivaishnava philosophy.</description>
+    <itunes:subtitle>Melkote Scholars talks मेलुकोटे-विद्वद्-भाषणानि</itunes:subtitle>
+    <itunes:summary>Lectures and talks by Melkote Scholars on Vedanta, Sanskrit, and Srivaishnava philosophy.</itunes:summary>
+    <link>https://archive.org/details/melkote-scholars_YT</link>
+    <language>kn</language>
+    <lastBuildDate>Fri, 04 Dec 2026 04:29:58 GMT</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 04:29:58 GMT</pubDate>
+    <webMaster>podcast-bhaaratii@googlegroups.com</webMaster>
+    <itunes:author>Melkote Scholars</itunes:author>
+    <itunes:owner>
+      <itunes:name>podcast-bhaaratii@googlegroups.com</itunes:name>
+      <itunes:email>podcast-bhaaratii@googlegroups.com</itunes:email>
+    </itunes:owner>
+    <image>
+      <url>https://i.imgur.com/dQjPQYi.jpg</url>
+      <title>Melkote Scholars talks मेलुकोटे-विद्वद्-भाषणानि</title>
+      <link>https://archive.org/details/melkote-scholars_YT</link>
+    </image>
+    <itunes:image href="https://i.imgur.com/dQjPQYi.jpg"/>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:keywords></itunes:keywords>
+    <item>
+      <title>ST_20261204_Manusmriti_-_Quotation_in_rajya_sabha_what_manusmriti_actual.mp3</title>
+      <description>ST_20261204_Manusmriti_-_Quotation_in_rajya_sabha_what_manusmriti_actual.mp3</description>
+      <link>https://archive.org/download/melkote-scholars_YT/ST_20261204_Manusmriti_-_Quotation_in_rajya_sabha_what_manusmriti_actual.mp3</link>
+      <itunes:summary>ST_20261204_Manusmriti_-_Quotation_in_rajya_sabha_what_manusmriti_actual.mp3</itunes:summary>
+      <itunes:subtitle>ST_20261204_Manusmriti_-_Quotation_in_rajya_sabha_what_manusmriti_actual.mp3</itunes:subtitle>
+      <guid>https://archive.org/download/melkote-scholars_YT/ST_20261204_Manusmriti_-_Quotation_in_rajya_sabha_what_manusmriti_actual.mp3</guid>
+      <enclosure url="https://archive.org/download/melkote-scholars_YT/ST_20261204_Manusmriti_-_Quotation_in_rajya_sabha_what_manusmriti_actual.mp3" type="audio/mpeg" length="3581884"/>
+      <itunes:duration>00:14:55</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 04:29:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>ST_20260923_Sanatanam_-Samanvayam_-_Vyasar_-_Vivekanandar._Guru_purnima.mp3</title>
+      <description>ST_20260923_Sanatanam_-Samanvayam_-_Vyasar_-_Vivekanandar._Guru_purnima.mp3</description>
+      <link>https://archive.org/download/melkote-scholars_YT/ST_20260923_Sanatanam_-Samanvayam_-_Vyasar_-_Vivekanandar._Guru_purnima.mp3</link>
+      <itunes:summary>ST_20260923_Sanatanam_-Samanvayam_-_Vyasar_-_Vivekanandar._Guru_purnima.mp3</itunes:summary>
+      <itunes:subtitle>ST_20260923_Sanatanam_-Samanvayam_-_Vyasar_-_Vivekanandar._Guru_purnima.mp3</itunes:subtitle>
+      <guid>https://archive.org/download/melkote-scholars_YT/ST_20260923_Sanatanam_-Samanvayam_-_Vyasar_-_Vivekanandar._Guru_purnima.mp3</guid>
+      <enclosure url="https://archive.org/download/melkote-scholars_YT/ST_20260923_Sanatanam_-Samanvayam_-_Vyasar_-_Vivekanandar._Guru_purnima.mp3" type="audio/mpeg" length="2432705"/>
+      <itunes:duration>00:10:08</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 04:29:58 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
