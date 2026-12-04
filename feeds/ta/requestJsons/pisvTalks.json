@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "pisvTalks"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "PISV Talks पराङ्कुशाचार्य-वैदिक-शोध-संस्था",
+    "description": "Lectures from Parankushachar Institute of Vedic Studies (PISV).",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "ta",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "PISV",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}

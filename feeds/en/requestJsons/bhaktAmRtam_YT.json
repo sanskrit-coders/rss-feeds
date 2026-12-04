@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "bhaktAmRtam_YT"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "bhaktAmRtam talks भक्तामृतम्",
+    "description": "Svairalapam and talks from Bhakthamrutham on Srivaishnava and Vedanta topics.",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "en",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "Bhakthamrutham",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}

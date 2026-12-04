@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "nArAyaNAchArya_mbh"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "KS Narayanacharya Mahabharata talks नारायणाचार्य-महाभारत-भाषणानि",
+    "description": "Mahabharata talks in Kannada by Dr. K. S. Narayanacharya.",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "kn",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "KS Narayanacharya",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}

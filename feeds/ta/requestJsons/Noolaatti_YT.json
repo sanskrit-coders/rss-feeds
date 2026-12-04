@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "Noolaatti_YT"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "Noolaatti talks",
+    "description": "Lectures and talks from Noolaatti on Srivaishnava philosophy and Divya Prabandham.",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "ta",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "Noolaatti",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}

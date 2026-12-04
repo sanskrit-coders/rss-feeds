@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "sahasra-nAma_venkaTesh"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "Venkatesh on Vishnu Sahasranama सहस्रनामसु वेङ्कटेशः",
+    "description": "Talks on Vishnu Sahasranama by Dr Venkatesh.",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "ta",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "Dr Venkatesh",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}

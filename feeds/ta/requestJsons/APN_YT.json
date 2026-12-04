@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "APN_YT"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "APN talks अनन्त-पद्मनाभाचार्य-भाषणानि",
+    "description": "Lectures and upanyasams by Sri U. Ve. Ananta Padmanabhacharya Swami (APN Swami).",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "ta",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "अनन्त-पद्मनाभाचार्यः",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "deshika-daily"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "deshika-daily talks देशिक-दैनिकम्",
+    "description": "Daily talks on Swami Vedanta Desika and Srivaishnava sampradaya.",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "ta",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "deshika-daily",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "nRsiMha-priya"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "nRsiMha-priya talks नृसिंह-प्रिय-धारा",
+    "description": "Talks from Sri Nrusimha Priya.",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "ta",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "Sri Nrusimha Priya",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}

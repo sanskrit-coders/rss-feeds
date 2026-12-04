@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "AchAryapAdukA_YT"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "AchAryapAdukA talks आचार्य-पादुका",
+    "description": "Lectures and talks from Acharya Paduka.",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "ta",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "Acharya Paduka",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}
