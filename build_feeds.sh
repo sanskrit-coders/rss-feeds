@@ -1,24 +1,32 @@
 #!/usr/bin/env bash
+set -u
 
 ## Setup
-mkdir auto-built-feeds
-wget -N https://github.com/sanskrit-coders/db-interface/raw/master/bin/artifacts/db-interface.jar 
+mkdir -p auto-built-feeds
+if [ -z "${PYTHON:-}" ]; then
+  if [ -x "$HOME/gitland/python_venv/bin/python" ]; then
+    PYTHON="$HOME/gitland/python_venv/bin/python"
+  else
+    PYTHON="python3"
+  fi
+fi
 
 ## Sanskrit
 
 ### Dormant
-# java -Xmx1G -Xss32m -jar db-interface.jar podcastFromRequest --requestJsonPath feeds/sa/requestJsons/mahAbhArata-mUla-paThanam.json  --outputPath auto-built-feeds/sa/mahAbhArata-mUla-paThanam.rss
+# "$PYTHON" -m audio_curation.podcast_rss --request-json-path feeds/sa/requestJsons/mahAbhArata-mUla-paThanam.json --output-path auto-built-feeds/sa/mahAbhArata-mUla-paThanam.rss
 
 ## Kannada
+"$PYTHON" -m audio_curation.podcast_rss --request-json-path feeds/kn/requestJsons/melkote-scholars.json --output-path auto-built-feeds/kn/melkote-scholars.rss
 
 ## English
 
 ### Rare updates
-java -Xmx1G -Xss32m -jar db-interface.jar podcastFromRequest --requestJsonPath feeds/en/requestJsons/SrijanFoundationTalks.json  --outputPath  auto-built-feeds/en/SrijanFoundationTalks.rss
-java -Xmx1G -Xss32m -jar db-interface.jar podcastFromRequest --requestJsonPath feeds/en/requestJsons/IndicTodayTalks.json  --outputPath  auto-built-feeds/en/IndicTodayTalks.rss
-java -Xmx1G -Xss32m -jar db-interface.jar podcastFromRequest --requestJsonPath feeds/en/requestJsons/IndicAcademyTalks.json  --outputPath  auto-built-feeds/en/IndicAcademyTalks.rss
+"$PYTHON" -m audio_curation.podcast_rss --request-json-path feeds/en/requestJsons/SrijanFoundationTalks.json --output-path auto-built-feeds/en/SrijanFoundationTalks.rss
+"$PYTHON" -m audio_curation.podcast_rss --request-json-path feeds/en/requestJsons/IndicTodayTalks.json --output-path auto-built-feeds/en/IndicTodayTalks.rss
+"$PYTHON" -m audio_curation.podcast_rss --request-json-path feeds/en/requestJsons/IndicAcademyTalks.json --output-path auto-built-feeds/en/IndicAcademyTalks.rss
 
 ## Tamil
-java -Xmx1G -Xss32m -jar db-interface.jar podcastFromRequest --requestJsonPath feeds/ta/requestJsons/rAmAnuja-dayA-audio.json  --outputPath  auto-built-feeds/ta/rAmAnuja-dayA-audio.rss
-java -Xmx1G -Xss32m -jar db-interface.jar podcastFromRequest --requestJsonPath feeds/ta/requestJsons/shrI-vaiShNavopanyAsAH.json  --outputPath  auto-built-feeds/ta/shrI-vaiShNavopanyAsAH.rss
-java -Xmx1G -Xss32m -jar db-interface.jar podcastFromRequest --requestJsonPath feeds/ta/requestJsons/stotra-pArAyaNa-kainkaryam-audio.json  --outputPath  auto-built-feeds/ta/stotra-pArAyaNa-kainkaryam-audio.rss
+"$PYTHON" -m audio_curation.podcast_rss --request-json-path feeds/ta/requestJsons/rAmAnuja-dayA-audio.json --output-path auto-built-feeds/ta/rAmAnuja-dayA-audio.rss
+"$PYTHON" -m audio_curation.podcast_rss --request-json-path feeds/ta/requestJsons/shrI-vaiShNavopanyAsAH.json --output-path auto-built-feeds/ta/shrI-vaiShNavopanyAsAH.rss
+"$PYTHON" -m audio_curation.podcast_rss --request-json-path feeds/ta/requestJsons/stotra-pArAyaNa-kainkaryam-audio.json --output-path auto-built-feeds/ta/stotra-pArAyaNa-kainkaryam-audio.rss

@@ -5,7 +5,7 @@ on:
     branches: [ master ]
   pull_request:
     branches: [ master ]
-  schedule: # minute hour_UTC day_of_month month day_of_week 
+  schedule: # minute hour_UTC day_of_month month day_of_week
     - cron: "30 5 * * *"
   workflow_dispatch:
     inputs:
@@ -16,17 +16,21 @@ jobs:
   transform:
     runs-on: ubuntu-latest
     steps:
-      - name: Inject slug/short variables
-        uses: rlespinasse/github-slug-action@v3.x
       - name: Checkout
         id: checkout
-        uses: actions/checkout@master
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install audio_curation
+        run: pip install --no-deps git+https://github.com/sanskrit-coders/audio_curation.git
       - name: Build feeds
         id: clean_build
-        run: bash build_feeds.sh
+        run: PYTHON=python bash build_feeds.sh
       - name: Deploy
         if: ${{ github.event_name != 'pull_request' && steps.clean_build.conclusion == 'success'}}
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./auto-built-feeds

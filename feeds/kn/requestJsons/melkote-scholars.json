@@ -1,0 +1,17 @@
+{
+  "archiveIds": [
+    "melkote-scholars_YT"
+  ],
+  "useArchiveOrder": true,
+  "filePattern": ".*\\.mp3",
+  "podcastTemplate": {
+    "title": "Melkote Scholars talks मेलुकोटे-विद्वद्-भाषणानि",
+    "description": "Lectures and talks by Melkote Scholars on Vedanta, Sanskrit, and Srivaishnava philosophy.",
+    "imageUrl": "https://i.imgur.com/dQjPQYi.jpg",
+    "languageCode": "kn",
+    "publisherEmail": "podcast-bhaaratii@googlegroups.com",
+    "author": "Melkote Scholars",
+    "isExplicitYesNo": "no",
+    "categories": ["Society & Culture"]
+  }
+}
