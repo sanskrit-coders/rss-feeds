@@ -8,3 +8,26 @@ This repository curates and publishes rss feeds on various topics (mostly podcas
 
 ## Tips and tech details
 See the [sanskrit-coders page](https://sanskrit-coders.github.io/content/audio/podcasts/).
+
+## Podcasts catalog spreadsheet
+
+Catalog spreadsheet: <https://docs.google.com/spreadsheets/d/1KMhtMaHCQpucqxH3aVcmYmPvQyV9vmunvckV2ARvD4M/edit?gid=0#gid=0>
+
+- Tab `Podcast-आवली`, columns `A:Q`:
+  1. `name`
+  2. `Base feed`
+  3. `Apple`
+  4. `Play`
+  5. `Stitcher`
+  6. `Tunein`
+  7. `File store`
+  8. `Archive publisher`
+  9. `Play Maintainer`
+  10. `Apple maintainer`
+  11. `Feed-generation site`
+  12. `Topic`
+  13. `Language`
+  14. `Videos`
+  15. `Last updated`
+  16. `YT conversion command`
+  17. `update command`
